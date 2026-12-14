@@ -1,110 +1,80 @@
-<div align="center">
-  <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="100"/>
-</div>
+<h1 align="center">Ebenezer Agbekeye Oluwabusayo</h1>
 
-<h1 align="center">Hi, I'm Eben 👋 &nbsp;Welcome to my GitHub</h1>
+<p align="center"><strong>Senior Software Engineer · Software Architect · AI & Product Engineer</strong></p>
 
-<p align="center">
-  <strong>Senior Software Engineer · Backend & AI Engineer · Software Architect · Product Builder</strong>
-</p>
+<p align="center">Improving Lives, one commit at a time.</p>
 
 <p align="center">
-  Improving Lives, one commit at a time.
+  <a href="https://www.linkedin.com/in/nezeroriginal/">LinkedIn</a> ·
+  <a href="https://github.com/iNezerr?tab=repositories">Repositories</a> ·
+  <a href="https://app.daily.dev/eben58">daily.dev</a> ·
+  <a href="https://coff.ee/nezer">Support my work</a>
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/nezeroriginal/">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge">
-  </a>
-  <a href="https://coff.ee/nezer" target="_blank">
-    <img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee" height="41" width="174">
-  </a>
-</p>
+---
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=iNezerr&style=flat-square&color=blue" alt="Profile Views">
-</div>
+## About me
+
+I'm Eben, a software engineer and product builder based in Ghana, with over six years of experience building software across backend engineering, applied AI, system architecture and cloud infrastructure.
+
+I build end-to-end products, from understanding the problem and designing the architecture to implementation, deployment and iteration. I'm particularly interested in technology that expands access to education, careers and economic opportunity across Africa and emerging markets.
+
+- **Senior Software Engineer** at BeeHyv Software Solutions
+- **Program Lead** at myCodeEdge Africa
+- **Christian, mentor and creative** with a passion for building useful technology and serving people.
+
+## What I work on
+
+| Domain | Engineering focus |
+| --- | --- |
+| Backend & distributed systems | REST APIs, multi-tenant platforms, asynchronous workers, queues, data pipelines and integrations |
+| Applied AI | AI agents, LLM applications, retrieval-augmented generation (RAG), semantic search, MCP and vector databases |
+| Architecture & infrastructure | System design, database modeling, cloud deployment, CI/CD, observability and reliability |
+| Product engineering | SaaS, business automation, SEO technology, developer tools and career platforms |
+
+## Technical toolkit
+
+| Layer | Technologies |
+| --- | --- |
+| Languages | Python, TypeScript, JavaScript, SQL |
+| Backend | Django, FastAPI, Node.js, REST APIs |
+| Frontend | React, Next.js |
+| Data & storage | PostgreSQL, Redis, Supabase, FAISS, vector databases |
+| AI & orchestration | LLM APIs, LangGraph, RAG, MCP, AI agents |
+| Infrastructure | Docker, GitHub Actions, AWS, Google Cloud, Coolify |
+
+## Selected public projects
+
+| Project | What it does |
+| --- | --- |
+| [SmartReadAI](https://github.com/iNezerr/smartreadai) | Document retrieval and question answering over PDF and EPUB content, using embeddings and FAISS similarity search. |
+| [Resume Parser TS](https://github.com/iNezerr/ha_resume_parser) | TypeScript library that extracts structured profile, experience, education and skills data from PDF resumes. |
+| [Shared Prayer Library](https://github.com/iNezerr/shared-prayer-lib) | Shared TypeScript data models, business logic and Supabase integration for a cross-platform prayer tracker. |
+| [Resend Gmail Service](https://github.com/iNezerr/resend_gmail_service) | FastAPI and Next.js email tool for sending branded messages through Resend with selectable aliases. |
+
+[Explore all my public repositories](https://github.com/iNezerr?tab=repositories).
+
+## Engineering philosophy
+
+- Start with the problem, then choose the technology.
+- Prefer proven open-source foundations and extend them through supported interfaces.
+- Design for security, correctness, reliability, scalability and maintainability.
+- Measure real outcomes. Make failures observable and recovery predictable.
+- Treat product design, user experience and business value as part of engineering.
+
+## Currently exploring
+
+- Reliable, extensible AI agents and context-sharing infrastructure
+- Retrieval quality, evaluation and efficient RAG architectures
+- Durable background execution, idempotency and distributed system reliability
+- Intelligent automation for businesses and career development
+
+## Let's connect
+
+I'm interested in collaborating on backend systems, applied AI, developer infrastructure and products that make a meaningful difference.
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/nezeroriginal/).
 
 ---
 
-### 🚀 About Me
-
-I'm a Senior Software Engineer focused on building backend systems, AI applications, and products that solve real problems.
-
-My work sits across software engineering, system architecture, AI, cloud infrastructure, product thinking, and technical leadership. I care about more than getting code to run. I care about building systems that are useful, reliable, maintainable, and able to grow.
-
-* 💼 Senior Software Engineer @ BeeHyv Software Solutions
-* 🧭 Program Lead @ myCodeEdge Africa
-* 🐍 Building heavily with Python, Django, FastAPI, PostgreSQL, and APIs
-* 🤖 Building AI agents, RAG systems, LLM applications, and AI-powered products
-* ⚛️ Working across the stack when the product needs it, including React, TypeScript, and Node.js
-* ☁️ Working with Docker, AWS, GCP, CI/CD, deployment infrastructure, and production systems
-* 🌍 Interested in building technology for Africa and emerging markets
-* 🧠 I think in systems, products, architecture, and long-term maintainability
-* ✝️ My faith in God shapes how I approach life, work, leadership, and impact
-
----
-
-### 🛠 Tech Stack
-
-<p>
-<img src="https://github.com/devicons/devicon/blob/master/icons/python/python-original.svg" title="Python" alt="Python" width="40" height="40"/>
-<img src="https://github.com/devicons/devicon/blob/master/icons/typescript/typescript-original.svg" title="TypeScript" alt="TypeScript" width="40" height="40"/>
-<img src="https://github.com/devicons/devicon/blob/master/icons/django/django-plain.svg" title="Django" alt="Django" width="40" height="40"/>
-<img src="https://github.com/devicons/devicon/blob/master/icons/fastapi/fastapi-original.svg" title="FastAPI" alt="FastAPI" width="40" height="40"/>
-<img src="https://github.com/devicons/devicon/blob/master/icons/nodejs/nodejs-original.svg" title="Node.js" alt="Node.js" width="40" height="40"/>
-<img src="https://github.com/devicons/devicon/blob/master/icons/react/react-original.svg" title="React" alt="React" width="40" height="40"/>
-<img src="https://github.com/devicons/devicon/blob/master/icons/postgresql/postgresql-original.svg" title="PostgreSQL" alt="PostgreSQL" width="40" height="40"/>
-<img src="https://github.com/devicons/devicon/blob/master/icons/redis/redis-original.svg" title="Redis" alt="Redis" width="40" height="40"/>
-<img src="https://github.com/devicons/devicon/blob/master/icons/docker/docker-original.svg" title="Docker" alt="Docker" width="40" height="40"/>
-<img src="https://github.com/devicons/devicon/blob/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" title="AWS" alt="AWS" width="40" height="40"/>
-<img src="https://github.com/devicons/devicon/blob/master/icons/googlecloud/googlecloud-original.svg" title="Google Cloud" alt="Google Cloud" width="40" height="40"/>
-<img src="https://github.com/devicons/devicon/blob/master/icons/github/github-original.svg" title="GitHub" alt="GitHub" width="40" height="40"/>
-</p>
-
-**Also working with:** AI Agents · RAG · LLMs · LangGraph · MCP · REST APIs · Vector Databases · Supabase · CI/CD · System Design
-
----
-
-### 🧩 What I Build
-
-* Backend platforms and REST APIs
-* AI agents and LLM-powered applications
-* RAG and semantic search systems
-* Internal tools and business automation
-* SaaS and product platforms
-* Cloud-deployed production systems
-* Education and career technology
-* Real estate technology and CRM systems
-
----
-
-### 📊 GitHub Stats
-
-<a href="https://app.daily.dev/eben58">
-  <img src="https://api.daily.dev/devcards/v2/hqsExUXhqarcRIQ9yuIfM.png?type=default&r=cp6" width="356" alt="Eben's Dev Card"/>
-</a>
-
-![](https://github-readme-stats.vercel.app/api?username=iNezerr\&theme=highcontrast\&background=000000\&hide_border=true\&include_all_commits=true\&count_private=true)
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=iNezerr\&theme=dark\&hide_border=true\&border_radius=5.1\&short_numbers=true\&date_format=j%20M%5B%20Y%5D)](https://git.io/streak-stats)
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=iNezerr\&layout=compact\&theme=highcontrast)](https://github.com/anuraghazra/github-readme-stats)
-
----
-
-### ✍️ Writing & Ideas
-
-I write about software engineering, backend architecture, AI systems, product building, career growth, and lessons from building real products.
-
-* [LinkedIn](https://www.linkedin.com/in/nezeroriginal/)
-
----
-
-### 🌍 What I'm Interested In
-
-I'm especially interested in engineering work around:
-
-**Backend Systems · Applied AI · AI Agents · RAG · Developer Tools · Cloud Infrastructure · Product Engineering · Education Technology · African Tech**
-
-If you're building something meaningful in any of these areas, feel free to connect.
+<p align="center"><strong>Improving Lives, one commit at a time.</strong></p>
