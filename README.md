@@ -7,8 +7,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/nezeroriginal/">LinkedIn</a> ·
   <a href="https://github.com/iNezerr?tab=repositories">Repositories</a> ·
-  <a href="https://app.daily.dev/eben58">daily.dev</a> ·
-  <a href="https://coff.ee/nezer">Support my work</a>
+  <a href="https://app.daily.dev/eben58">daily.dev</a>
 </p>
 
 ---
